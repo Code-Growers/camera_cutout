@@ -141,11 +141,16 @@ The catalog is intentionally local and deterministic. Update it when Apple relea
 
 The [example](example/) application draws the cutout shape at its physical screen position with a repeating glow animation and displays the returned bounds and accuracy.
 
-<p align="center">
-  <img src="docs/images/android-nothing-a063-portrait.png" width="360" alt="Camera Cutout example outlining the hole-punch camera on a Nothing A063 in portrait orientation">
-</p>
-
-<p align="center"><em>Android exact-path detection on a Nothing A063: the glow follows the physical hole-punch camera while the example reports the detected bounds and accuracy.</em></p>
+<table>
+  <tr>
+    <td align="center"><img src="doc/images/android-nothing-a063-portrait.png" width="320" alt="Camera Cutout example outlining the hole-punch camera on a Nothing A063 in portrait orientation"></td>
+    <td align="center"><img src="doc/images/ios-iPhone-17-pro-portrait.png" width="320" alt="Camera Cutout example outlining the Dynamic Island on an iPhone 17 Pro in portrait orientation"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Android</strong><br>Exact OS path on a Nothing A063</td>
+    <td align="center"><strong>iOS</strong><br>Estimated catalog geometry on an iPhone 17 Pro</td>
+  </tr>
+</table>
 
 ## License
 
