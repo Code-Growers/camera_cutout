@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name = 'camera_cutout'
-  s.version = '0.1.0'
+  s.version = '0.1.1'
   s.summary = 'Camera cutout geometry for Flutter.'
   s.description = 'Reads camera cutout bounds, safe insets, and drawable shape geometry.'
   s.homepage = 'https://github.com/Code-Growers/camera_cutout'

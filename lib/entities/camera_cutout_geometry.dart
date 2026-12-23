@@ -3,10 +3,16 @@ import 'dart:ui';
 import 'camera_cutout_path.dart';
 import 'serialization.dart';
 
+/// The shape family of a camera cutout.
 enum CameraCutoutKind { notch, holePunch, dynamicIsland, unknown }
 
+/// How closely a [CameraCutoutGeometry] matches the real cutout.
+///
+/// Values are [exact] for a path reported by the system, [estimated] for a shape
+/// from the bundled iOS catalog, and [boundsOnly] when there is no path.
 enum CameraCutoutAccuracy { exact, estimated, boundsOnly }
 
+/// The position and shape of a single camera cutout.
 class CameraCutoutGeometry {
   const CameraCutoutGeometry({
     required this.bounds,
@@ -38,10 +44,18 @@ class CameraCutoutGeometry {
     );
   }
 
+  /// The bounding box in logical pixels, relative to the application window.
   final Rect bounds;
+
+  /// The shape family of the cutout.
   final CameraCutoutKind kind;
+
+  /// How closely [bounds] and [path] match the real cutout.
   final CameraCutoutAccuracy accuracy;
+
+  /// The outline of the cutout, or null when only [bounds] are known.
   final CameraCutoutPath? path;
 
+  /// Whether [path] is available and not empty.
   bool get hasPath => path != null && !path!.isEmpty;
 }

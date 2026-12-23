@@ -1,6 +1,6 @@
 name: camera_cutout
 description: A Flutter plugin for reading camera cutout bounds, safe insets, and drawable shape geometry on Android and iOS.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/Code-Growers/camera_cutout
 issue_tracker: https://github.com/Code-Growers/camera_cutout/issues
 homepage: https://codegrowers.tech

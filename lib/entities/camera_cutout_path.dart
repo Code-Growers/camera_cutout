@@ -105,6 +105,7 @@ extension on CameraCutoutPathOperation {
   }
 }
 
+/// The outline of a camera cutout as a list of drawing commands.
 class CameraCutoutPath {
   CameraCutoutPath(Iterable<CameraCutoutPathCommand> commands)
     : commands = List<CameraCutoutPathCommand>.unmodifiable(commands);
@@ -115,10 +116,13 @@ class CameraCutoutPath {
     );
   }
 
+  /// The drawing commands in order. The list is unmodifiable.
   final List<CameraCutoutPathCommand> commands;
 
   bool get isEmpty => commands.isEmpty;
 
+  /// Converts the commands to a `dart:ui` [Path] in logical pixels, relative to
+  /// the application window.
   Path toPath() {
     final Path path = Path();
     for (final CameraCutoutPathCommand command in commands) {
