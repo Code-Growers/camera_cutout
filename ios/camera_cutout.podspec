@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name = 'camera_cutout'
-  s.version = '0.1.1'
+  s.version = '0.1.2'
   s.summary = 'Camera cutout geometry for Flutter.'
   s.description = 'Reads camera cutout bounds, safe insets, and drawable shape geometry.'
   s.homepage = 'https://github.com/Code-Growers/camera_cutout'
@@ -9,7 +9,7 @@ Pod::Spec.new do |s|
   s.source = { :path => '.' }
   s.source_files = 'camera_cutout/Sources/camera_cutout/**/*.swift'
   s.dependency 'Flutter'
-  s.platform = :ios, '13.0'
+  s.platform = :ios, '15.0'
   s.pod_target_xcconfig = {
     'DEFINES_MODULE' => 'YES',
     'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'i386'

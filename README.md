@@ -25,10 +25,10 @@ UIKit exposes safe areas but does not expose iPhone sensor-housing geometry. The
 
 ## Requirements
 
-- Flutter 3.38.0 or later
-- Dart 3.10.0 or later
+- Flutter 3.47.0 or later
+- Dart 3.13.0 or later
 - Android API 24 or later
-- iOS 13.0 or later
+- iOS 15.0 or later
 
 ## Installation
 
